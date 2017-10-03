@@ -45,18 +45,28 @@ if(!A){
 Another great operator is the ternary operator for conditional statements (? :). Let's say we have a variable, , and a condition, . If the condition is true, we want  to be assigned the value of ; if condition  is false, we want  to be assigned the value of . We can write this with the following simple statement:
 v = c ? a : b;
 
-In other words, you can read c ? a : b as "if  is true, then ; otherwise, ". Whichever value is chosen by the statement is then assigned to . 
+In other words, you can read c ? a : b as "if  is true, then ; otherwise, ". 
+Whichever value is chosen by the statement is then assigned to . 
 
 ### Switch Statement
 This is a great control structure for when your control flow depends on a number of known values. Let's say we have a variable, , whose possible values are , , , and each value has an action to perform (which we will call some variant of ). We can switch between actions with the following code:
+
 switch (condition) {
+
     case val0: 	behavior0;
+
                 break;
+
     case val1:	behavior1;
+
                 break;
+
     case val2:	behavior2;
+
                 break;
+
     default: 	behavior;
+
                 break;
 }
 
